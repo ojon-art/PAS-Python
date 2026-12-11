@@ -1,0 +1,11 @@
+[
+    {
+        "id": 1,
+        "judul": "Jalan dekat sekolah rusak",
+        "lokasi": "Gerbang utama sekolah",
+        "deskripsi": "Lubang jalan mengganggu pejalan kaki dan pengendara.",
+        "pelapor": "Siswa",
+        "status": "Antri",
+        "sdg": 16
+    }
+]
