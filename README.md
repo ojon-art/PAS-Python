@@ -43,4 +43,5 @@ python main.py
 3. Fungsi CRUD dibuat mengembalikan data agar proses antar file mudah dilacak.
 
 ## Link Video Presentasi
-[Isi tautan Google Drive atau YouTube]
+[OBS Studionya nggak bisa ngrekam suara pak]
+
